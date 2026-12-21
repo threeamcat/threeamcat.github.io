@@ -1,0 +1,70 @@
+@font-face { font-family: "Baloo 2"; src: url("/assets/fonts/Baloo2.ttf") format("truetype"); font-weight: 400 800; font-display: swap; }
+
+:root {
+  color-scheme: dark;
+  --night: #120e26; --bg: #1a1338; --panel: #241b46; --line: #3d3170;
+  --text: #fff4dc; --muted: #cbc3e3; --orange: #ff962e; --yellow: #ffd03c; --mint: #6ef0cc; --ink: #261a30;
+}
+@media (prefers-contrast: more) {
+  :root { --muted: #ebe6f7; --line: #8a7cc0; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--night); color: var(--text); }
+body { font: 500 1.125rem/1.6 "Baloo 2", system-ui, sans-serif; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--orange); text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+h1, h2, h3 { font-weight: 800; line-height: 1.15; margin: 0; }
+h2 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin-bottom: 0.6rem; }
+h3 { font-size: 1.3rem; margin-bottom: 0.3rem; color: var(--yellow); }
+p, ul, ol { margin: 0.6rem 0; }
+ul, ol { padding-left: 1.3rem; }
+li { margin: 0.35rem 0; }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.92em; background: var(--night); border: 1px solid var(--line); border-radius: 6px; padding: 0.05em 0.35em; }
+
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
+.narrow { max-width: 44rem; }
+
+/* the top of every page */
+.top { border-bottom: 1px solid var(--line); background: var(--bg); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--text); text-decoration: none; font-weight: 800; font-size: 1.5rem; }
+.brand img { width: 40px; height: 40px; border-radius: 9px; }
+.top nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.top nav a { color: var(--muted); text-decoration: none; font-weight: 700; }
+.top nav a:hover, .top nav a[aria-current="page"] { color: var(--text); }
+
+/* home */
+.hero { background: linear-gradient(#3a2a6a, var(--night)); padding: 2rem 0 0.5rem; text-align: center; }
+.hero img { width: min(22rem, 80vw); margin: 0 auto; }
+.hero h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.tagline { font-size: clamp(1.25rem, 3.8vw, 1.6rem); font-weight: 700; color: var(--yellow); margin: 0.8rem 0 1.4rem; }
+.buy { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
+.button { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 14rem; padding: 0.7rem 1.4rem; border-radius: 14px; text-decoration: none; font-weight: 800; line-height: 1.25; border: 2px solid var(--line); background: var(--panel); color: var(--text); }
+.button small { font-weight: 600; color: var(--muted); font-size: 0.9rem; }
+.button.main { background: linear-gradient(#ffb347, #f07a1a); border-color: #ffc46e; color: var(--ink); font-size: 1.2rem; }
+.button.main small { color: #4a2c12; }
+.button.soon { cursor: default; }
+section.block { margin: 3rem 0; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 1rem; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.3rem; }
+.card p { margin: 0.3rem 0 0; color: var(--muted); }
+.phones { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 0.8rem; }
+.phones img { width: 100%; border-radius: 16px; border: 1px solid var(--line); }
+.facts { columns: 2 16rem; column-gap: 2rem; }
+.facts li { break-inside: avoid; }
+
+/* text pages */
+.page { padding-top: 2rem; padding-bottom: 1rem; }
+.page h1 { font-size: clamp(2.2rem, 8vw, 3rem); }
+.when { color: var(--muted); margin-top: 0.2rem; }
+.page section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.3rem; margin-top: 1.2rem; }
+.page section h2 { font-size: 1.45rem; }
+
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 1.4rem 0 2.5rem; color: var(--muted); font-size: 1rem; }
+footer p { margin: 0.3rem 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero img { animation: rise 700ms ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
