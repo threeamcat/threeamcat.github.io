@@ -36,7 +36,7 @@ AdMob reads `app-ads.txt` from the root of the website that the store page names
 |---|---|
 | `index.html` | The home page: what the game is, five pictures from a phone, what is good to know. |
 | `privacy.html` | The privacy policy of the game on iPhone and Android and of this website. |
-| `support.html` | Help: how to play, saved games, videos, settings, languages, deleting data. |
+| `support.html` | Help: how to play, saved games, videos, Premium, settings, languages, deleting data. |
 | `app-ads.txt` | The line AdMob asks for, with the publisher ID of the board's AdMob account (the same as Snowburner's). |
 | `404.html` | The page for addresses that do not exist. |
 | `assets/` | Icon, logo and pictures from the game (`3am-cat`), `site.css`, and the game's font Baloo 2 under the SIL Open Font License (the licence file is next to it). |
