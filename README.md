@@ -24,7 +24,9 @@ It loads nothing from other sites: no trackers, no cookies, no external fonts. M
 | App Store Connect: Support URL | `https://threeamcat.github.io/support.html` |
 | App Store Connect: Marketing URL | `https://threeamcat.github.io/` |
 | AdMob: Privacy & messaging, the app's privacy policy | `https://threeamcat.github.io/privacy.html` |
-| Google Play (later): privacy policy and website | the same two |
+| Google Play Console: App content, Privacy policy | `https://threeamcat.github.io/privacy.html` |
+| Google Play Console: Store settings, Website | `https://threeamcat.github.io/` |
+| Google Play Console: Store settings, Email | the same address as in `privacy.html` |
 
 AdMob reads `app-ads.txt` from the root of the website that the store page names as the developer's site, so the Marketing URL (App Store) and the website (Google Play) must be `https://threeamcat.github.io/`. AdMob checks it within about a day after the app is in the store and linked in AdMob.
 
